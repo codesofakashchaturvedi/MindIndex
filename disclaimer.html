@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindIndex | Disclamer & Privacy Policy</title>
+    {% include 'common/mylinks.html' %}
+</head>
+<body style="background-color:rgb(255, 235, 238);">
+    <div class="container-fluid">
+        {% include 'common/header.html' %}
+        <div class="row main">
+            <div class="row" style="height: 15px;"></div>
+            <div id="targetDiv">
+            <div class="card mb-3" style="max-width: 100%;background-color: rgb(255,235,238); border-radius: 50px;"><div class="shadow shadow-lg bg-body" style="border-radius: 50px; padding: 9px;">
+                <div class="row g-0" style="border-radius: 50px; max-width: 100%;">    
+                    <div class="col-md-8">
+                        <div class="card-body" style="background-color:rgb(221, 238, 239); border-radius: 50px;">
+                            <h2 class="card-title" style="background-color: navy; color: white; border-radius: 50px; text-align: center; padding: 20px;"><b>Disclaimer</b></h2><hr>
+                           <p><b>MindIndex</b> is intended solely for informational and self-reflection purposes to help users
+                            better understand their emotional well-being through basic questionnaires and general suggestions.
+                            This website does not provide medical, psychological, or psychiatric advice and is not a substitute 
+                            for professional diagnosis, treatment or therapy. 
+                            The tools and insights offered here are non-clinical and are meant to encourage self-awareness—not to replace expert care.
+                            If you are experiencing emotional distress, struggling with your mental health, or facing a crisis, 
+                            we strongly recommend speaking with a qualified mental health professional.<br>
+                            By using this website, you agree to these terms and understand that the content provided is not intended as professional advice. 
+                            Always prioritize your mental health and seek support when needed.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4" class="shadow shadow-lg bg-body" style="max-height: 300px; border-radius: 50px;">
+                        <img src="{{url_for('static',filename='images/disclaimer.jpeg')}}" class="img-fluid rounded-start" style="height: 325px; margin-left: 80px; margin-top: 10px;">
+                    </div>
+                </div>
+             </div>
+            </div>
+            </div>
+            <div id="targetDiv">
+            <div class="card mb-3" style="max-width: 100%;background-color: rgb(255,235,238); border-radius: 50px;"><div class="shadow shadow-lg bg-body" style="border-radius: 50px; padding: 9px;">
+                <div class="row g-0" style="border-radius: 50px; max-width: 100%;"> 
+                    <div class="col-md-4" class="shadow shadow-lg bg-body" style="max-height: 300px; border-radius: 50px;">
+                        <img src="{{url_for('static',filename='images/privacy.jpeg')}}" class="img-fluid rounded-start" style="height: 400px; margin-left: 0px; margin-top: 10px; width: 500px;">
+                    </div>   
+                    <div class="col-md-8">
+                        <div class="card-body" style="background-color:  rgb(221, 238, 239); border-radius: 50px;">
+                            <h2 class="card-title" style="background-color: navy; color: white; border-radius: 50px; text-align: center; padding: 20px;"><b>Privacy Policy</b></h2><hr>
+                            <p>This privacy policy explains how we handle your information while you use <b>MindIndex</b> platform.<b>If you have any questions or concerns about this policy, feel free to contact.
+                            Your privacy matters.</b></p>
+                            <li style="margin-left: 10px;"><b>No Personal Data Collection:</b>
+                            We do not collect, store, or share any personally identifiable information (such as &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;your name, email address, phone number, or IP address). 
+                            All interactions on this website are anonymous.</li>
+                            <li style="margin-left: 10px;"><b>No Cookies or Tracking:</b>
+                            We do not use cookies, third-party trackers, or analytics tools to monitor your activity &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;on this website. 
+                            Your usage remains private and secure.</li>
+                            <li style="margin-left: 10px;"><b>Third-Party Links:</b>
+                            Our website may include links to mental health helplines or external resources. 
+                            We are not &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;responsible for the privacy practices of these external sites.</li>
+                            <li style="margin-left: 10px;"><b>Changes to This Policy:</b>
+                            We may update this privacy policy from time to time. Any changes will be clearly posted &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;on this page.</li><br>
+                        </div>           
+                    </div><br>
+                    </div>
+            </div></div></div>
+        </div>
+        {% include 'common/footer.html' %}
+    </div>
+</body>
+</html>
